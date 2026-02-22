@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gizlilik Politikası — Tahsilo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --emerald-500: #10b981;
+            --emerald-600: #059669;
+            --emerald-700: #047857;
+            --emerald-800: #065f46;
+            --warm-50: #fafaf9;
+            --warm-100: #f5f5f4;
+            --warm-200: #e7e5e4;
+            --warm-500: #78716c;
+            --warm-800: #292524;
+            --warm-900: #1c1917;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', -apple-system, sans-serif;
+            color: var(--warm-800);
+            background: var(--warm-50);
+            -webkit-font-smoothing: antialiased;
+        }
+        .header {
+            background: linear-gradient(165deg, var(--emerald-600), var(--emerald-800));
+            padding: 48px 24px;
+            text-align: center;
+        }
+        .header a {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            margin-bottom: 24px;
+        }
+        .header .logo {
+            width: 36px; height: 36px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 10px;
+            display: flex; align-items: center; justify-content: center;
+            color: white; font-family: 'Sora', sans-serif; font-weight: 800; font-size: 18px;
+        }
+        .header .brand { font-family: 'Sora', sans-serif; font-weight: 700; font-size: 18px; color: white; }
+        .header h1 {
+            font-family: 'Sora', sans-serif;
+            font-size: clamp(28px, 4vw, 36px);
+            font-weight: 700;
+            color: white;
+            margin-bottom: 8px;
+        }
+        .header p { color: rgba(255,255,255,0.7); font-size: 15px; }
+
+        .content {
+            max-width: 760px;
+            margin: -32px auto 0;
+            padding: 48px 32px 64px;
+            background: white;
+            border-radius: 24px 24px 0 0;
+            position: relative;
+            z-index: 2;
+        }
+        .lang-toggle {
+            display: flex; gap: 8px; margin-bottom: 32px; justify-content: flex-end;
+        }
+        .lang-toggle button {
+            padding: 6px 16px; border-radius: 8px; border: 1.5px solid var(--warm-200);
+            background: white; font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 600;
+            color: var(--warm-500); cursor: pointer; transition: all 0.2s;
+        }
+        .lang-toggle button.active {
+            background: var(--emerald-600); color: white; border-color: var(--emerald-600);
+        }
+        .update { font-size: 13px; color: var(--warm-500); margin-bottom: 32px; }
+
+        h2 {
+            font-family: 'Sora', sans-serif;
+            font-size: 20px; font-weight: 700;
+            color: var(--warm-900);
+            margin: 36px 0 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--warm-100);
+        }
+        h2:first-of-type { margin-top: 0; }
+        p, li { font-size: 15px; line-height: 1.75; color: var(--warm-700); margin-bottom: 12px; }
+        ul { padding-left: 20px; margin-bottom: 16px; }
+        li { margin-bottom: 6px; }
+        strong { color: var(--warm-900); }
+        a { color: var(--emerald-600); }
+
+        .contact-card {
+            background: var(--emerald-50, #ecfdf5);
+            border-radius: 16px;
+            padding: 24px;
+            margin-top: 32px;
+            border-left: 4px solid var(--emerald-500);
+        }
+        .contact-card h3 {
+            font-family: 'Sora', sans-serif;
+            font-size: 16px; font-weight: 700; margin-bottom: 8px; color: var(--emerald-800);
+        }
+        .contact-card p { margin-bottom: 4px; font-size: 14px; }
+
+        footer {
+            max-width: 760px; margin: 0 auto;
+            padding: 24px 32px;
+            text-align: center;
+            border-top: 1px solid var(--warm-200);
+        }
+        footer p { font-size: 13px; color: var(--warm-500); }
+        footer a { color: var(--warm-500); text-decoration: none; }
+        footer a:hover { color: var(--emerald-600); }
+
+        .lang-section { display: none; }
+        .lang-section.active { display: block; }
+
+        @media (max-width: 600px) {
+            .content { padding: 32px 20px 48px; border-radius: 16px 16px 0 0; }
+            .header { padding: 36px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <a href="/">
+        <div class="logo">T</div>
+        <span class="brand">tahsilo</span>
+    </a>
+    <h1>Gizlilik Politikası</h1>
+    <p>Privacy Policy</p>
+</div>
+
+<div class="content">
+    <div class="lang-toggle">
+        <button class="active" onclick="switchLang('tr')">🇹🇷 Türkçe</button>
+        <button onclick="switchLang('en')">🇬🇧 English</button>
+    </div>
+
+    <!-- TÜRKÇE -->
+    <div id="lang-tr" class="lang-section active">
+        <p class="update">Son güncelleme: 21 Şubat 2026</p>
+
+        <h2>1. Genel Bakış</h2>
+        <p>Tahsilo ("Uygulama"), Vertex Digital Systems LLC ("Şirket", "biz") tarafından geliştirilmiş bir veresiye ve borç takip uygulamasıdır. Bu gizlilik politikası, uygulamamızı kullanırken kişisel bilgilerinizin nasıl toplandığını, kullanıldığını ve korunduğunu açıklar.</p>
+
+        <h2>2. Toplanan Veriler</h2>
+        <p>Tahsilo aşağıdaki verileri toplar:</p>
+        <ul>
+            <li><strong>Hesap bilgileri:</strong> Kayıt sırasında e-posta adresi ve şifre (şifre hashlenerek saklanır)</li>
+            <li><strong>Müşteri bilgileri:</strong> İsim, telefon numarası, fotoğraf, not (kullanıcı tarafından girilen)</li>
+            <li><strong>İşlem kayıtları:</strong> Borç ve ödeme tutarları, tarihler, kategoriler</li>
+            <li><strong>Gelir-gider kayıtları:</strong> Tutar, kategori, tarih, not</li>
+            <li><strong>Uygulama ayarları:</strong> Dükkan adı, para birimi tercihi, bildirim ayarları</li>
+        </ul>
+
+        <h2>3. Veri Saklama</h2>
+        <p>Verileriniz <strong>cihazınızda yerel olarak</strong> (SQLite veritabanında) saklanır. Müşteri bilgileri, işlem kayıtları ve gelir-gider verileri sunucuya gönderilmez. Yalnızca hesap doğrulama bilgileri (e-posta) güvenli bir üçüncü taraf hizmeti olan Supabase üzerinde tutulur.</p>
+
+        <h2>4. Üçüncü Taraf Hizmetler</h2>
+        <ul>
+            <li><strong>Supabase:</strong> Kimlik doğrulama (authentication) için kullanılır. Yalnızca e-posta adresinizi saklar.</li>
+            <li><strong>Expo:</strong> Uygulama dağıtımı ve güncelleme bildirimleri için kullanılır.</li>
+        </ul>
+        <p>Bu hizmetler dışında hiçbir üçüncü taraf ile veri paylaşılmaz.</p>
+
+        <h2>5. Veri Paylaşımı</h2>
+        <p>Kişisel verilerinizi <strong>satmayız, kiralamayız veya üçüncü taraflarla paylaşmayız.</strong> Verileriniz yalnızca:</p>
+        <ul>
+            <li>WhatsApp veya SMS ile paylaşım: Kullanıcının kendi isteğiyle müşteriye borç özeti gönderimi</li>
+            <li>JSON dışa aktarım: Kullanıcının kendi isteğiyle veri yedekleme</li>
+        </ul>
+
+        <h2>6. Veri Güvenliği</h2>
+        <p>Verilerinizi korumak için endüstri standardı güvenlik önlemleri kullanıyoruz. Şifreler hashlenerek saklanır, iletişim HTTPS üzerinden şifrelenir ve yerel veriler cihazınızın güvenlik sistemleriyle korunur.</p>
+
+        <h2>7. Çocuk Gizliliği</h2>
+        <p>Tahsilo 13 yaşın altındaki çocuklara yönelik değildir ve bilerek bu yaş grubundan kişisel veri toplamaz.</p>
+
+        <h2>8. Veri Silme</h2>
+        <p>İstediğiniz zaman:</p>
+        <ul>
+            <li>Uygulama içinden müşteri ve işlem verilerini silebilirsiniz</li>
+            <li>Uygulamayı cihazınızdan kaldırarak tüm yerel verileri silebilirsiniz</li>
+            <li>Hesabınızın tamamen silinmesi için <a href="mailto:hello@tahsilo.app">hello@tahsilo.app</a> adresine yazabilirsiniz</li>
+        </ul>
+
+        <h2>9. Değişiklikler</h2>
+        <p>Bu gizlilik politikasını zaman zaman güncelleyebiliriz. Önemli değişiklikler uygulama içi bildirim ile duyurulur.</p>
+
+        <div class="contact-card">
+            <h3>📧 İletişim</h3>
+            <p><strong>Vertex Digital Systems LLC</strong></p>
+            <p>30 N Gould St Ste R, Sheridan, WY 82801, USA</p>
+            <p>E-posta: <a href="mailto:hello@tahsilo.app">hello@tahsilo.app</a></p>
+        </div>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="lang-en" class="lang-section">
+        <p class="update">Last updated: February 21, 2026</p>
+
+        <h2>1. Overview</h2>
+        <p>Tahsilo ("Application") is a debt and credit tracking application developed by Vertex Digital Systems LLC ("Company", "we"). This privacy policy explains how your personal information is collected, used, and protected when you use our application.</p>
+
+        <h2>2. Data We Collect</h2>
+        <p>Tahsilo collects the following data:</p>
+        <ul>
+            <li><strong>Account information:</strong> Email address and password during registration (passwords are stored hashed)</li>
+            <li><strong>Customer information:</strong> Name, phone number, photo, notes (entered by user)</li>
+            <li><strong>Transaction records:</strong> Debt and payment amounts, dates, categories</li>
+            <li><strong>Income-expense records:</strong> Amount, category, date, notes</li>
+            <li><strong>App settings:</strong> Shop name, currency preference, notification settings</li>
+        </ul>
+
+        <h2>3. Data Storage</h2>
+        <p>Your data is stored <strong>locally on your device</strong> (in a SQLite database). Customer information, transaction records, and income-expense data are not sent to any server. Only account verification information (email) is stored on Supabase, a secure third-party service.</p>
+
+        <h2>4. Third-Party Services</h2>
+        <ul>
+            <li><strong>Supabase:</strong> Used for authentication. Only stores your email address.</li>
+            <li><strong>Expo:</strong> Used for app distribution and update notifications.</li>
+        </ul>
+        <p>No data is shared with any third parties beyond these services.</p>
+
+        <h2>5. Data Sharing</h2>
+        <p>We <strong>do not sell, rent, or share your personal data with third parties.</strong> Your data is only shared when:</p>
+        <ul>
+            <li>WhatsApp or SMS sharing: User voluntarily sends debt summary to their customer</li>
+            <li>JSON export: User voluntarily backs up their data</li>
+        </ul>
+
+        <h2>6. Data Security</h2>
+        <p>We use industry-standard security measures to protect your data. Passwords are stored hashed, communication is encrypted via HTTPS, and local data is protected by your device's security systems.</p>
+
+        <h2>7. Children's Privacy</h2>
+        <p>Tahsilo is not intended for children under 13 and does not knowingly collect personal data from this age group.</p>
+
+        <h2>8. Data Deletion</h2>
+        <p>At any time, you can:</p>
+        <ul>
+            <li>Delete customer and transaction data from within the app</li>
+            <li>Remove the app from your device to delete all local data</li>
+            <li>Contact <a href="mailto:hello@tahsilo.app">hello@tahsilo.app</a> to request complete account deletion</li>
+        </ul>
+
+        <h2>9. Changes</h2>
+        <p>We may update this privacy policy from time to time. Significant changes will be announced through in-app notifications.</p>
+
+        <div class="contact-card">
+            <h3>📧 Contact</h3>
+            <p><strong>Vertex Digital Systems LLC</strong></p>
+            <p>30 N Gould St Ste R, Sheridan, WY 82801, USA</p>
+            <p>Email: <a href="mailto:hello@tahsilo.app">hello@tahsilo.app</a></p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p><a href="/">Tahsilo</a> · <a href="/privacy-policy.html">Gizlilik</a> · <a href="/terms-of-service.html">Koşullar</a> · <a href="/support.html">Destek</a></p>
+    <p style="margin-top: 8px;">© 2026 Vertex Digital Systems LLC</p>
+</footer>
+
+<script>
+function switchLang(lang) {
+    document.querySelectorAll('.lang-section').forEach(el => el.classList.remove('active'));
+    document.getElementById('lang-' + lang).classList.add('active');
+    document.querySelectorAll('.lang-toggle button').forEach(btn => btn.classList.remove('active'));
+    event.target.classList.add('active');
+}
+</script>
+
+</body>
+</html>
